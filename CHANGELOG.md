@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Focus rings match the inputs' light ring (`ring-2 ring-ring/20`, no
+  offset): the field and operator selects of a filter row (before a thick
+  full-strength ring with an offset on every focus) and the `Button:Button`
+  and `Button:Link` components such as "Filter hinzufügen" (before the
+  same strong ring on keyboard focus).
+
 ## [1.4.3] - 2026-11-27
 
 ### Changed
